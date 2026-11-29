@@ -16,7 +16,7 @@
 
 ---
 
-## 3. นิยามจากแหล่งอื่นที่น่าเชื่อถือ
+## 3. นิยามจากแหล่งอื่น
 
 จาก [NIST Computer Security Resource Center (CSRC) Glossary](https://csrc.nist.gov/glossary/term/sandbox):
 
@@ -34,7 +34,7 @@
 
 ---
 
-## 5. คำแปลด้วย GenAI (อย่างน้อย 2 เครื่องมือ)
+## 5. คำแปลด้วย GenAI (2 เครื่องมือ)
 
 ### เครื่องมือที่ 1: Gemini
 
